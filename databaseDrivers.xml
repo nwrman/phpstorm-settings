@@ -1,11 +1,11 @@
 <application>
   <component name="LocalDatabaseDriverManager" version="201">
-    <driver id="sqlite.xerial" name="Sqlite (Xerial)">
-      <artifact id="Xerial SQLiteJDBC" name="Xerial SQLiteJDBC" use="true" version="3.40.1" />
-    </driver>
     <driver id="postgresql">
       <remarks>dv3</remarks>
       <artifact id="PostgreSQL" name="PostgreSQL" use="true" version="42.7.3" />
+    </driver>
+    <driver id="sqlite.xerial" name="Sqlite (Xerial)">
+      <artifact id="Xerial SQLiteJDBC" name="Xerial SQLiteJDBC" use="true" version="3.40.1" />
     </driver>
     <driver id="derby.embedded" name="Derby (Embedded)" />
     <driver id="derby.remote" name="Derby (Remote)" />

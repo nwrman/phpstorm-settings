@@ -2,6 +2,7 @@
   <action id="$Paste">
     <keyboard-shortcut first-keystroke="meta v" />
   </action>
+  <action id="ActivateBookmarksToolWindow" />
   <action id="Back">
     <mouse-shortcut keystroke="button4" />
     <keyboard-shortcut first-keystroke="ctrl meta left" />
@@ -56,6 +57,7 @@
   <action id="ReplaceInPath">
     <keyboard-shortcut first-keystroke="ctrl alt h" />
   </action>
+  <action id="RunAnything" />
   <action id="RunClass">
     <keyboard-shortcut first-keystroke="ctrl t" />
   </action>
